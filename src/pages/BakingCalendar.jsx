@@ -378,7 +378,7 @@ export default function BakingCalendar() {
         ${gridHtml}
       </body>
       </html>
-    \`;
+    `;
 
     iframe.contentWindow.document.open();
     iframe.contentWindow.document.write(html);
