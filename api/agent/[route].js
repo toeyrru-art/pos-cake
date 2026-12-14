@@ -123,7 +123,6 @@ export default async function handler(req, res) {
             id,
             customer_name,
             pickup_date,
-            pickup_time,
             status,
             total_amount,
             preorder_items (
